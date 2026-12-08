@@ -1,0 +1,415 @@
+// Copyright ©2023 Rally Solutions. All rights reserved.
+
+// MARK: - ERRORS
+"error_unknow" = "Nous ne pouvons pas effectuer cette action pour le moment, veuillez réessayer";
+
+// MARK: - VALIDATION
+"field_password_lowercase_letter" = "Au moins 1 lettre minuscule";
+"field_password_uppercase_letter" = "Au moins 1 lettre majuscule";
+"field_password_numbers" = "Au moins 1 chiffre";
+"field_password_length" = "Au moins 8 caractères";
+"field_email_format" = "Format d'e-mail invalide";
+
+// MARK: - COMMONS
+"title_folder" = "DOSSIER";
+"title_time_card" = "CARNET DE POINTAGE";
+"title_new_document" = "Nouveau Document";
+"title_active_documents" = "DOCUMENTS ACTIFS";
+"delete_active_documents" = "Tout Supprimer";
+"delete" = "Supprimer";
+"move_to_trash" = "Envoyer à la corbeille";
+"remove" = "Retirer";
+"share" = "Partager";
+"alert_title" = "avertissement!";
+"continue" = "Continuer";
+"move" = "Déplacer";
+"select" = "Sélectionner";
+"change" = "Changer";
+"close" = "Fermer";
+"done" = "Terminé";
+"start" = "Start";
+"stop" = "Stop";
+"confirm" = "Confirmer";
+"overwrite" = "Écraser";
+"automatic" = "A";
+"manual" = "M";
+"reset" = "Reset";
+"edit" = "Edit";
+"time" = "Heure";
+"total" = "Total";
+"export" = "Exporter";
+"on" = "on";
+"off" = "off";
+"save" = "Enregistrer";
+"cancel" = "Annuler";
+"create" = "Créer";
+"document" = "Document";
+"hours_short" = "H";
+"minutes_short" = "M";
+"seconds_short" = "S";
+"decimals_short" = "D";
+"rename" = "Renommer";
+"copy_to" = "copier...";
+"move_to" = "déplacer...";
+"shakedown" = "Shakedown";
+"qualifying" = "Qualification";
+"import_to" = "Importer un Fichier";
+"modeN" = "N";
+"modeR" = "R";
+"default" = "Par défaut";
+"pen" = "Stylo";
+"marker" = "Marqueur";
+"corrector" = "Correcteur";
+"eraser" = "Gomme";
+"icons" = "Icônes";
+"lasso" = "Lasso";
+"lineWidth" = "Épaisseur du trait";
+"split" = "Split";
+"lights" = "PHARES";
+"pdf" = "PDF";
+"km" = "km";
+"mile" = "mi";
+"distance_units" = "Unités de distance";
+"deleted" = "supprimé";
+"exit" = "Oui, je veux quitter";
+"back" = "Ne pas enregistrer";
+"add" = "Ajouter";
+"active" = "Oui, je souhaite continuer";
+"ok" = "OK";
+"sos" = "SOS";
+
+// MARK: - HOME
+"tabbar_home" = "ACCUEIL";
+"tabbar_documents" = "DOCUMENTS";
+"tabbar_templates" = "MODÈLES";
+"tabbar_regulations" = "RÈGLEMENTS";
+"tabbar_calendar" = "CALENDRIER";
+"tabbar_settings" = "PARAMÈTRES";
+
+// MARK: - Folders
+"documents_files" = "Fichiers";
+"documents_folder" = "Dossier";
+"documents_search_file" = "Rechercher un fichier";
+"documents_rename_file" = "Renommer";
+"documents_create_file" = "Sélectionner les paramètres du cahier";
+"documents_modal_delete_file_title" = "Supprimer le fichier %@ ?";
+"documents_modal_delete_folder_title" = "Supprimer le dossier %@ ?";
+"documents_modal_overwrite_file_title" = "Écraser le fichier %@ ?";
+"documents_modal_folder_year_title" = "Créer un dossier Année";
+"documents_modal_folder_create_title" = "Nom du nouveau dossier";
+"documents_modal_folder_create_field" = "Nom du dossier";
+"folder_year" = "ANNÉE";
+"folder_championship" = "CHAMPIONNAT";
+"folder_rally" = "RALLYE";
+"personal_Documents" = "Docs Personnels";
+"search_field_title" = "Recherche";
+"search_result_title" = "RÉSULTATS DE LA RECHERCHE POUR";
+"documents_modal_archive_rename_title" = "Nouveau nom";
+"documents_modal_archive_rename_field" = "Nom";
+"select_rally_on_action" = "Sélectionner le Rallye Sur Action";
+"folders_popup_copy_folder_title" = "Copier le dossier \"%@\" vers...";
+"folders_popup_copy_file_title" = "Copier le fichier \"%@\" vers...";
+"folders_popup_move_folder_title" = "Déplacer le dossier \"%@\" vers...";
+"folders_popup_move_file_title" = "Déplacer le fichier \"%@\" vers...";
+"folders_popup_import_title" = "Importer des fichiers vers...";
+"document_active_add" = "Ajouter aux Documents Actifs";
+"document_active_remove" = "Retirer des Documents Actifs";
+"document_active_title" = "Documents Actifs";
+"document_active_error" = "Cette action n'est pas possible avec les Documents Actifs";
+
+// MARK: - GLOBAL SETTINGS
+"new_settings" = "Nouveau modèle";
+"settings_template" = "Modèle de paramètres";
+"settings_app" = "Rally Codriver App";
+"settings_codriver_profile" = "Profil de Copilote";
+"settings_notebooks" = "Paramètres du Cahier";
+"settings_trash" = "corbeille";
+"settings_trash_title" = "fichiers supprimés";
+"settings_trash_button" = "vider la corbeille";
+"settings_trash_not_files" = "il n'y a aucun fichier dans la corbeille";
+"settings_trash_empty_trash_after" = "Les fichiers de la corbeille seront définitivement supprimés %@ jours après leur suppression";
+
+// MARK: - CODRIVER PROFILE
+"field_codriver_name" = "Nom du Copilote";
+"name" = "Prénom";
+"field_codriver_last_name" = "Nom de Famille du Copilote";
+"last_name" = "nom de famille";
+"field_codriver_nickname" = "surnom du copilote";
+"birth_date" = "Date de Naissance";
+"language" = "Langue";
+"codriver_logo" = "Logo du Copilote";
+"change_logo" = "Changer le logo";
+"remove_logo" = "Effacer le logo";
+"action_save_profile" = "Enregistrer le profil";
+
+// MARK: - CODRIVER APP
+"website" = "www.rallycodriver.app";
+"user_manual" = "Manuel de l'Utilisateur";
+"privacy_politics" = "Politique de Confidentialité";
+"legal_text" = "Texte Légal";
+"contact_email" = "Contactez-nous : ";
+"send_email" = "Envoyer un e-mail";
+
+// MARK: - RALLY
+"title_rally_on_action" = "SÉLECTIONNER RALLYE SUR ACTION";
+
+// MARK: - COVER
+"cover_title" = "Couverture";
+"title_cover_create_document" = "CRÉER UN DOCUMENT";
+"title_cover_select_type" = "SÉLECTIONNER LE TYPE";
+"field_cover_year" = "année";
+"field_cover_championship" = "championnat";
+"field_cover_rally" = "rallye";
+"field_cover_file_name" = "nom du fichier";
+"field_cover_stage_name" = "nom de la spéciale";
+"field_cover_document_name" = "nom du document";
+"field_cover_driver" = "pilote";
+"field_cover_car" = "nom de la voiture";
+"action_start_notes" = "COMMENCER";
+"action_restart_notes" = "SUIT DU (P. %d)";
+"action_export_pdf" = "Exporter en PDF";
+"action_duplicate_document" = "Dupliquer";
+"action_save_document" = "Enregistrer";
+"action_add_stage" = "AJOUTER PASSAGE";
+"field_error_invalid_format" = "Format invalide";
+"stage_special_stage" = "Épreuve Spéciale";
+"stage_shakedown_qualifying" = "Shakedown Qualification";
+"stage_test" = "Test";
+"stage_notebook" = "Essai";
+"action_available_splits" = "Chronos/Splits Disponibles";
+"action_available_splits_compare" = "CHRONOS/SPLITS DISPONIBLES À COMPARER";
+"action_empty_splits_compare" = "AUCUN CHRONO/SPLITS À COMPARER";
+"select_split" = "SÉLECTIONNER LE CHRONO/SPLITS";
+"split_number" = "Split %@";
+"finish_time" = "TEMPS D'ARRIVÉE";
+"run_date" = "Passage Date";
+"run_title" = "PASSAGE";
+"start_title" = "H. DÉPART";
+"splits" = "Chronos/Splits";
+"import_splits" = "Importer des Chronos/Splits";
+"selected_split_title" = "Temps/Splits à comparer";
+"unselect" = "Désélectionner";
+"compare_splits_documents_title" = "Comparer les Temps/Splits d'un autre document";
+"edit_finish_time" = "Modifier l'heure d'arrivée";
+"not_compare_time" = "Ne pas Comparer Temps/Splits";
+
+// MARK: - STAGE INFO
+"stage_info_title" = "Info Spéciale";
+"description" = "description";
+"ratings" = "notations";
+"audio_files" = "fichiers audio";
+"tyres" = "pneus";
+"first" = "première";
+"second" = "seconde";
+"stage_description_placeholder" = "Saisissez une description de la spéciale...";
+"stage_info_rating_grip" = "niveau d'adhérence";
+"stage_info_rating_gravel" = "nettoyage des graviers";
+"stage_info_rating_bumpiness" = "bosselages de la route";
+"stage_info_rating_width" = "largeur de la piste";
+"stage_info_rating_speed" = "vitesse moyenne";
+"stage_info_rating_cuts" = "coupes";
+"stage_info_rating_puncture" = "risque de crevaison";
+"stage_info_rating_dirtiness" = "État de la chaussée";
+"tyres_av" = "AVANT";
+"tyres_ar" = "ARRIÈRE";
+"tyres_spare" = "SECOURS";
+"tyres_election" = "Choix des pneus";
+"tyres_pressures_temperature" = "Pressions et Température";
+"tyres_pressures_temperature_placeholder" = "Écrire vos informations";
+
+// MARK: - NOTES
+"title_note_mode" = "MODE";
+"clean_page" = "Nettoyer la page";
+"add_page_before" = "Ajouter une page avant";
+"add_page" = "AJOUTER PAGE";
+"add_page_after" = "Ajoutee page après";
+"insert_picture" = "Insérer image";
+"import_pages" = "Importer des pages de";
+"delete_only_page_warning" = "Le document doit avoir au moins une page.";
+"split" = "Split";
+"delete_pages" = "Retirer la page";
+"delete_pages_action_title" = "Retirer la page";
+"confirm_delete_page" = "Retirer les pages sélectionnées";
+"ss_start_time" = "HEURE DE DÉPART";
+"total_trip" = "Trip Total";
+"partial_trip" = "Trip Partial";
+"to_finish" = "DJA";
+"gps_off" = "GPS DÉSACTIVÉ";
+"gps_not_authorizated" = "GPS NON AUTORISÉ";
+"magic_buttons_configuration" = "CONFIGURATION DES BOUTONS MAGIQUES";
+"gps_activate" = "GPS ON";
+"gps_disabled" = "GPS OFF";
+"not_available" = "PAS DISPONIBLE";
+"grid_selection" = "Sélection de la Grille";
+"import_pages_button" = "Importer %d pages";
+"import_images_button" = "Importer %d images";
+"select_all" = "Tout sélectionner";
+"deselect_all" = "Tout désélectionner";
+"select_images" = "Images sélectionner";
+"select_pdf" = "PDF sélectionner";
+"import_title" = "Importer";
+"import_images_title" = "Importer";
+"import_end" = "Fin";
+"import_start" = "Début";
+"select_starting_page" = "Sélectionner la page de départ o page de démarrage";
+"from_page" = "à partir de la page";
+"import_from_page_title" = "Sélectionner la position d'importation";
+"copy_from_page_title" = "Sélectionner la position d'copier";
+
+// MARK: - SETTINGS NOTES
+"save_settings" = "ENREGISTRER";
+"global_settings" = "Paramètres Globaux";
+"notebook_settings" = "PARAMÈTRES DU CAHIER";
+"restore_default" = "RESTAURER";
+"save_template_settings" = "ENREGISTRER NOUVEAU MODÈLE";
+"orientation" = "Orientation";
+"portrait" = "portrait";
+"landscape" = "paysage";
+"pass_pages" = "Scroll";
+"full_page" = "Plein écran";
+"roll" = "Roll";
+"background_color" = "Arrière-plan";
+"lines" = "Lignes";
+"color" = "Couleur";
+"intensity" = "Intensité";
+"width" = "Largeur";
+"reading_line" = "Ligne de Lecture";
+"grid" = "Grille";
+"page_numbers" = "Numéros de Page";
+"counter" = "Compteur";
+"foward" = "avant";
+"backward" = "arrière";
+"eraser" = "Gomme";
+"pixel" = "pixel";
+"stroke" = "trait";
+"preview" = "prévisualisation";
+"change_color" = "Changer la couleur";
+"settings_name_placeholder" = "Nom des Paramètres";
+"pages" = "Pages";
+"alignment_bottom_trailling" = "EN BAS | À DROITE";
+"alignment_bottom_leading" = "EN BAS | À GAUCHE";
+"alignment_top_trailling" = "EN HAUT | À DROITE";
+"alignment_top_leading" = "EN HAUT | À GAUCHE";
+"alignment_none" = "AUCUN";
+"size" = "Taille";
+"tools_configurator" = "Configurations des Outils";
+"select_tool" = "Sélectionner Outil";
+"magic_button_editor" = "Éditeur de Bouton Magique";
+"archive_delete_on" = "%@ sur %@";
+"split_description" = "Touchez pour ajouter un split";
+"release_build_version" = "v%@ Release %@";
+
+// MARK: - Banner Messages
+"msg_gps_authorization" = "Autorisations GPS nécessaires pour cette fonctionnalité. Allez dans les paramètres de l'iPad et activez les autorisations GPS pour Rally Codriver App. ";
+"msg_magic_buttons_empty" = "Pas de Boutons Magiques configurés. Allez dans les paramètres du cahier et ajoutez des Boutons Magiques.";
+"msg_gps_localization" = "Localisation en cours...";
+"msg_gps_localization_stopped" = "Mises à jour de localisation arrêtées";
+"msg_invalid_data_title" = "DONNÉES INVALIDES";
+"msg_invalid_data" = "Certains passages contiennent des données invalides. Veuillez vérifier tous les champs.";
+"msg_export_pdf_title" = "Exporter en PDF \"%@\" vers...";
+"msg_create_document_title" = "CRÉER UN DOCUMENT";
+"msg_create_document_error" = "Le document n'a pas pu être créé. Veuillez vérifier tous les champs.";
+"msg_export_document_title" = "EXPORTER LE DOCUMENT";
+"msg_export_document_success" = "Document PDF créé et enregistré dans le dossier sélectionné.";
+"msg_export_document_orientation_warning_data" = "On ne peut exporter que des documents en configuration verticale. Modifiez l'orientation du mode N et R en vertical et réessayez.";
+"msg_import_pages_orientation_warning_data" = "Vous ne pouvez importer que des pages en orientation verticale. Modifiez l'orientation du mode N et R en vertical et réessayez.";
+"msg_import_images_orientation_warning_data" = "On ne peut importer que des images en configuration verticale. Modifiez l'orientation du mode N et R en vertical et réessayez.";
+"msg_import_pages_from_orientation_warning_data" = "Seules les images peuvent être importées à partir d'un document avec une mise en page verticale. Modifiez l'orientation du mode N et R en vertical dans le document à partir duquel vous souhaitez importer et réessayez.";
+"msg_zoom_orientation_warning_data" = "Seuls les documents avec une configuration verticale peuvent être réparés. Modifiez l'orientation des modes N et R en vertical dans les paramètres de votre document et réessayez.";
+"msg_zoom_alert_warning_data" = "Cet outil modifie la taille du texte sur toutes les pages de tes notes. Il est destiné à ajuster et/ou réparer la taille du texte affichée sur les pages. Si vous l'utilisez, assurez-vous de ne pas perdre une partie de la vue des informations affichées. Souhaites-vous continuer?";
+"msg_export_document_error_data" = "Le document n'a pas pu être exporté. Veuillez vérifier tous les champs.";
+"msg_export_document_error_filename" = "Échec de l'exportation du document au format PDF. Erreur lors de la création du nom de fichier.";
+"msg_export_document_error" = "Échec de l'exportation du document au format PDF.";
+"msg_save_document_title" = "ENREGISTRER LE DOCUMENT";
+"msg_save_document_success" = "Toutes les données du document ont été mises à jour et enregistrées.";
+"msg_save_document_error_data" = "Le document contient des données invalides. Veuillez vérifier tous les champs.";
+"msg_save_document_error_duplicate" = "Le document n'a pas pu être enregistré car un document portant le même nom existe déjà.";
+"msg_save_document_error_fields" = "Le document n'a pas pu être enregistré. Veuillez vérifier tous les champs et réessayer.";
+"msg_settings_restore_title" = "RESTAURER LES PARAMÈTRES";
+"msg_settings_restore_error" = "Impossible de restaurer les paramètres aux paramètres d'origine du cahier. Réessayez.";
+"msg_settings_restore_success" = "Paramètres restaurés aux paramètres d'origine du cahier.";
+"msg_settings_save_title" = "ENREGISTRER LES PARAMÈTRES";
+"msg_settings_save_success" = "Toutes les données de paramètres ont été mises à jour et enregistrées.";
+"msg_settings_save_error_fields" = "Les paramètres n'ont pas pu être enregistrés. Veuillez vérifier tous les champs.";
+"msg_settings_save_error_settings_name" = "Les paramètres n'ont pas pu être enregistrés. Nom de paramètre non valide.";
+"msg_settings_templates_delete_title" = "MODÈLE SUPPRIMÉ";
+"msg_settings_templates_delete_success" = "Modèle supprimé avec succès.";
+"msg_settings_templates_delete_error" = "Impossible de supprimer le modèle sélectionné. Réessayez.";
+"msg_codriver_profile_title" = "ENREGISTRER LE PROFIL DE COPILOTE";
+"msg_codriver_profile_success" = "Toutes les données du copilote ont été mises à jour et enregistrées.";
+"msg_codriver_profile_error" = "Les données du copilote n'ont pas pu être enregistrées. Veuillez vérifier le format de l'image et réessayer.";
+"msg_folders_archive_duplicate" = "Un fichier portant le même nom existe déjà.";
+"msg_folders_import_title" = "IMPORTER DES FICHIERS";
+"msg_folders_import_success" = "Fichiers importés dans le dossier sélectionné.";
+"msg_folders_import_error" = "Certains fichiers ne peuvent pas être importés dans le dossier sélectionné.";
+"msg_folders_new_document_title" = "NOUVEAU DOCUMENT";
+"msg_folders_new_document_error" = "Impossible de créer un document sans les paramètres de cahier disponibles.";
+"msg_folders_load_document_title" = "CHARGER LE DOCUMENT";
+"msg_folders_load_document_error" = "Le document n'a pas pu être chargé. Veuillez vérifier les dossiers de l'app.";
+"msg_folders_copy_title" = "ACTION DE COPIER";
+"msg_folders_copy_success" = "Fichier copié dans le dossier sélectionné.";
+"msg_folders_copy_error" = "Impossible de copier le fichier. Veuillez réessayer.";
+"msg_folders_move_title" = "ACTION DE DÉPLACER";
+"msg_folders_move_success" = "Fichier déplacé dans le dossier sélectionné.";
+"msg_folders_move_error" = "Impossible de déplacer le fichier. Veuillez réessayer.";
+"msg_folders_rename_title" = "ACTION DE RENOMMER";
+"msg_folders_rename_success" = "Fichier renommé avec le nom sélectionné.";
+"msg_folders_rename_error" = "Impossible de renommer le fichier. Veuillez réessayer.";
+"msg_folders_delete_folder_title" = "SUPPRIMER LE DOSSIER";
+"msg_folders_delete_folder_success" = "Dossier sélectionné supprimé.";
+"msg_folders_delete_folder_error" = "Impossible de supprimer le dossier sélectionné. Veuillez réessayer.";
+"msg_folders_delete_file_title" = "SUPPRIMER LE FICHIER";
+"msg_folders_delete_file_success" = "Fichier sélectionné supprimé.";
+"msg_folders_delete_file_error" = "Impossible de supprimer le fichier sélectionné. Veuillez réessayer.";
+"msg_page_view_import_success" = "Pages importées dans votre document.";
+"msg_trash_restore_success" = "Fichier restauré dans son dossier d'origine.";
+"msg_delete_folder_title" = "SUPPRIMER LE FICHIER";
+"msg_delete_folder_error" = "Vous ne pouvez pas supprimer un dossier contenant des documents. Supprimez d’abord les documents présents dans le dossier.";
+
+// MARK: - Alerts Messages
+"msg_continue_save" = "Les informations du document ont été modifiées. Voulez-vous les enregistrer?";
+"title_select_start_time" = "Sélectionner l'heure de départ";
+"msg_notes_exit" = "Voulez-vous quitter l'édition du document?";
+"msg_remove_all_active_documents" = "Voulez-vous supprimer tous les fichiers des Documents Actifs?";
+"msg_empty_trash" = "Vous allez vider la corbeille    . Cette action est irréversible.êtes-vous sûr de tout supprimer définitivement ?";
+
+// MARk: - Languages
+"language_spanish" = "Spanish";
+"language_english" = "English";
+"language_french" = "French";
+
+// MARK: - Documents Folder name
+"rally_folder_roadbooks" = "Roadbooks";
+"rally_folder_pacenotes" = "Cahier de Notes";
+"rally_folder_notice" = "Panneau d'Affichage";
+"personal_docs_folder_codriver" = "Copilote";
+"personal_docs_folder_driver" = "Pilote";
+"personal_docs_folder_car" = "Voiture";
+"personal_docs_folder_calendar" = "Calendrier";
+"personal_docs_folder_regulations" = "Règlement";
+
+// MARK: - Subscription banner
+"subscription_title" = "Activez votre abonnement";
+"msg_purchase_subscription_error_data" = "Une erreur s'est produite lors de l'achat. Vérifiez votre connexion Internet et réessayez.";
+"subscription_feature_title" = "Que peux-tu faire avec ton abonnement non actif/actif";
+"subscription_feature_1" = "Utilisation complète des fonctionnalités des fichiers";
+"subscription_feature_2" = "Vue diagramme avec importation d'images et de documents de notes";
+"subscription_feature_3" = "Édition et fonctionnalité complète des documents de notes déjà existants";
+"subscription_feature_4" = "Utilisation complète des fonctionnalités des documents";
+"subscription_feature_5" = "Synchronisation des fichiers avec iCloud";
+
+// MARK: - Cloud Messages
+"cloud_not_available" = "Vous n'avez pas activé iCloud. Afin d'utiliser l'application et d'avoir une copie de vos fichiers dans le cloud, vous devriez l'activer. Une fois activé, vous devez redémarrer l'application.";
+
+// MARK: - Tutorial
+"tutorial_title" = "Premiers pas";
+"tutorial_detail" = "Comment créer un document de notes?";
+"tutorial_action_button" = "Voir tutoriel";
+"tutorial_cancel_action_button" = "Annuler";
+"tutorial_youtube_action_button" = "Voir tous les tutoriels";
+
+// MARK: - Control Version
+"control_version_alert_title" = "Nouvelle version";
+"control_version_alert_message" = "Une nouvelle version de Rallycodriver est disponible sur l'App Store. Mettez à jour maintenant!";
+"control_version_alert_not_now_button" = "Pas maintenant";
+"control_version_alert_update_button" = "Mettre à jour";

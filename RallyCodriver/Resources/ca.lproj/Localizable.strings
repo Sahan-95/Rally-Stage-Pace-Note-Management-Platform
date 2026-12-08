@@ -1,0 +1,415 @@
+// Copyright ©2023 Rally Solutions. All rights reserved.
+
+// MARK: - ERRORS
+"error_unknow" = "No podem realitzar aquesta acció ara, intenta-ho de nou";
+
+// MARK: - VALIDATION
+"field_password_lowercase_letter" = "Com a mínim 1 lletra minúscula";
+"field_password_uppercase_letter" = "Com a mínim 1 lletra majúscula";
+"field_password_numbers" = "Com a mínim 1 número";
+"field_password_length" = "Com a mínim 8 caràcters";
+"field_email_format" = "Format email no vàlid";
+
+// MARK: - COMMONS
+"title_folder" = "CARPETA";
+"title_time_card" = "CARNET DE RUTA";
+"title_new_document" = "Nou Document";
+"title_active_documents" = "DOCUMENTS ACTIUS";
+"delete_active_documents" = "Treure tot";
+"delete" = "Esborra";
+"move_to_trash" = "Envia a paperera";
+"remove" = "Suprimeix";
+"share" = "Compartir";
+"alert_title" = "¡Atenció!";
+"continue" = "Continua";
+"move" = "Desplaça";
+"select" = "Selecciona";
+"change" = "Canvia";
+"close" = "Tanca";
+"done" = "Fet";
+"start" = "Start";
+"stop" = "Stop";
+"confirm" = "Confirmar";
+"overwrite" = "Sobreescriure";
+"automatic" = "A";
+"manual" = "M";
+"reset" = "Reset";
+"edit" = "Edit";
+"time" = "Hora";
+"total" = "Total";
+"export" = "Exporta";
+"on" = "on";
+"off" = "off";
+"save" = "Desa";
+"cancel" = "Anul.la";
+"create" = "Crea";
+"document" = "Document";
+"hours_short" = "H";
+"minutes_short" = "M";
+"seconds_short" = "S";
+"decimals_short" = "D";
+"rename" = "Canvia el nom";
+"copy_to" = "Copia a...";
+"move_to" = "Desplaça a...";
+"shakedown" = "Shakedown";
+"qualifying" = "Qualificació";
+"import_to" = "Importa Arxiu";
+"modeN" = "N";
+"modeR" = "R";
+"default" = "Defecte";
+"pen" = "Llapis";
+"marker" = "Resaltador";
+"corrector" = "Corrector";
+"eraser" = "Goma d'esborrar";
+"icons" = "Icones";
+"lasso" = "LLaç";
+"lineWidth" = "Ample de linia";
+"split" = "Split";
+"lights" = "FARS";
+"pdf" = "PDF";
+"km" = "km";
+"mile" = "mi";
+"distance_units" = "Unitats de mesura";
+"deleted" = "Esborrat";
+"exit" = "Sí, vull sortir";
+"back" = "No desar";
+"add" = "Afegeix";
+"active" = "Sí, desitjo continuar";
+"ok" = "OK";
+"sos" = "SOS";
+
+// MARK: - HOME
+"tabbar_home" = "HOME";
+"tabbar_documents" = "DOCUMENTS";
+"tabbar_templates" = "PLANTILLES";
+"tabbar_regulations" = "REGLAMENTS";
+"tabbar_calendar" = "CALENDARIS";
+"tabbar_settings" = "AJUSTOS";
+
+// MARK: - Folders
+"documents_files" = "Arxius";
+"documents_folder" = "Carpeta";
+"documents_search_file" = "Cerca arxiu";
+"documents_rename_file" = "Canvia el nom";
+"documents_create_file" = "Selecciona Ajustaments de la llibreta";
+"documents_modal_delete_file_title" = "Esborra arxiu %@?";
+"documents_modal_delete_folder_title" = "Esborra carpeta %@?";
+"documents_modal_overwrite_file_title" = "Sobreescriure el arxiu %@?";
+"documents_modal_folder_year_title" = "Crea carpeta Any";
+"documents_modal_folder_create_title" = "Nou nom de la carpeta";
+"documents_modal_folder_create_field" = "Nom de la carpeta";
+"folder_year" = "ANY";
+"folder_championship" = "CAMPIONAT";
+"folder_rally" = "RAL·LI";
+"personal_Documents" = "Documents Personals";
+"search_field_title" = "Cerca";
+"search_result_title" = "CERCA DE RESULTATS PER";
+"documents_modal_archive_rename_title" = "Nou nom";
+"documents_modal_archive_rename_field" = "Nom";
+"select_rally_on_action" = "Seleccciona Ral·li en Acció";
+"folders_popup_copy_folder_title" = "Copia carpeta \"%@\" a...";
+"folders_popup_copy_file_title" = "Copia arxiu \"%@\" a...";
+"folders_popup_move_folder_title" = "Desplaça carpeta \"%@\" a...";
+"folders_popup_move_file_title" = "Desplaça arxiu \"%@\" a...";
+"folders_popup_import_title" = "Importa arxiu a...";
+"document_active_add" = "Afegeix a Documents Actius";
+"document_active_remove" = "Suprimeix de Documents Actius";
+"document_active_title" = "Documents Actius";
+"document_active_error" = "No es pot realitzar aquesta acció amb Documents Actius";
+
+// MARK: - GLOBAL SETTINGS
+"new_settings" = "Nova plantilla";
+"settings_template" = "Ajustos de plantilla";
+"settings_app" = "Rally Codriver App";
+"settings_codriver_profile" = "Perfil Copilot";
+"settings_notebooks" = "Ajustos de la llibreta";
+"settings_trash" = "Paperera";
+"settings_trash_title" = "Arxius esborrats";
+"settings_trash_button" = "Buida paperera";
+"settings_trash_not_files" = "No hi han arxius a la paperera";
+"settings_trash_empty_trash_after" = "Els arxius de la paperera s'eliminaran definitivament %@ dies després de ser esborrats";
+
+// MARK: - CODRIVER PROFILE
+"field_codriver_name" = "Nom del copilot";
+"name" = "Nom";
+"field_codriver_last_name" = "Cognom del copilot";
+"last_name" = "Cognom";
+"field_codriver_nickname" = "Sobrenom del copilot";
+"birth_date" = "Data de naixement";
+"language" = "Idioma";
+"codriver_logo" = "Logo del copilot";
+"change_logo" = "Canvia logo";
+"remove_logo" = "Suprimeix logo";
+"action_save_profile" = "Desa perfil";
+
+// MARK: - CODRIVER APP
+"website" = "www.rallycodriver.app";
+"user_manual" = "Manual de l'usuari";
+"privacy_politics" = "Política de privacitat";
+"legal_text" = "Text legal";
+"contact_email" = "Contacteu-nos: ";
+"send_email" = "Envia email";
+
+// MARK: - RALLY
+"title_rally_on_action" = "SELECCIONA RAL·LI EN ACCIÓ";
+
+// MARK: - COVER
+"cover_title" = "Portada";
+"title_cover_create_document" = "CREA DOCUMENT";
+"title_cover_select_type" = "SELECCIONA TIPUS";
+"field_cover_year" = "any";
+"field_cover_championship" = "campionat";
+"field_cover_rally" = "Ral·li";
+"field_cover_file_name" = "nom de l'arxiu";
+"field_cover_stage_name" = "nom del tram";
+"field_cover_document_name" = "nom del document";
+"field_cover_driver" = "pilot";
+"field_cover_car" = "cotxe";
+"action_start_notes" = "INICI";
+"action_restart_notes" = "CONTINUAR DES DE (P %d)";
+"action_export_pdf" = "Exporta PDF";
+"action_duplicate_document" = "Duplica";
+"action_save_document" = "Desa";
+"action_add_stage" = "AFEGEIX PASSADA";
+"field_error_invalid_format" = "Format no vàlid";
+"stage_special_stage" = "Tram Cronometrat";
+"stage_shakedown_qualifying" = "Shakedown Qualificació";
+"stage_test" = "Test";
+"stage_notebook" = "Prova";
+"action_available_splits" = "Temps/Splits disponibles";
+"action_available_splits_compare" = "TEMPS/SPLITS DISPONIBLES PER COMPARAR";
+"action_empty_splits_compare" = "NO HI HAN TEMPS/SPLITS PER COMPARAR";
+"select_split" = "SELECCIONA TEMPS/SPLITS";
+"split_number" = "Split %@";
+"finish_time" = "TEMPS TOTAL";
+"run_date" = "Data i hora";
+"run_title" = "PASSADA";
+"start_title" = "HORA INICI";
+"splits" = "Temps/Splits";
+"import_splits" = "Importa Temps/Splits";
+"selected_split_title" = "Temps/Splits a comparar";
+"unselect" = "Anul·lar selecció";
+"compare_splits_documents_title" = "Comparar Temps/Splits d'un altre document";
+"edit_finish_time" = "Mofidicar el Temps d'arribada";
+"not_compare_time" = "No comparar Temps/Splits";
+
+// MARK: - STAGE INFO
+"stage_info_title" = "Informació del tram";
+"description" = "descripció";
+"ratings" = "Ràtios";
+"audio_files" = "arxius d'àudio";
+"tyres" = "pneumàtics";
+"first" = "primera";
+"second" = "segona";
+"stage_description_placeholder" = "Escriu la teva descripció del tram...";
+"stage_info_rating_grip" = "Nivell de grip";
+"stage_info_rating_gravel" = "Neteja pista a la terra";
+"stage_info_rating_bumpiness" = "Sotracs carretera";
+"stage_info_rating_width" = "Amplada";
+"stage_info_rating_speed" = "Velocitat mitja";
+"stage_info_rating_cuts" = "Ús d'interiors";
+"stage_info_rating_puncture" = "Risc de punxades";
+"stage_info_rating_dirtiness" = "Brutícia carretera";
+"tyres_av" = "DAVANT";
+"tyres_ar" = "DARRERA";
+"tyres_spare" = "RECANVI";
+"tyres_election" = "Elecció de pneumàtics";
+"tyres_pressures_temperature" = "Pressions i Temperatura";
+"tyres_pressures_temperature_placeholder" = "Escriu la teva información";
+
+// MARK: - NOTES
+"title_note_mode" = "MODE";
+"clean_page" = "Neteja pàgina";
+"add_page_before" = "Afegeix pàgina abans";
+"add_page" = "AFEGEIX PÀGINA";
+"add_page_after" = "Afegeix pàgina després";
+"insert_picture" = "Insereix imatge";
+"import_pages" = "Importa pàgines des de";
+"delete_only_page_warning" = "El document necessita tenir almenys una pàgina.";
+"split" = "Split";
+"delete_pages" = "Suprimeix pàgina";
+"delete_pages_action_title" = "Suprimeix pàgina";
+"confirm_delete_page" = "Suprimeix pàgines seleccionades";
+"ss_start_time" = "HORA INICI";
+"total_trip" = "Trip Total";
+"partial_trip" = "Trip Parcial";
+"to_finish" = "Dist. meta";
+"gps_off" = "GPS OFF";
+"gps_not_authorizated" = "GPS NO AUTORIZAT";
+"magic_buttons_configuration" = "CONFIGURACIÓ BOTONS MÀGICS";
+"gps_activate" = "GPS ACTIVAT";
+"gps_disabled" = "GPS DESACTIVAT";
+"not_available" = "NO DISPONIBLE";
+"grid_selection" = "Seleccció de columnes";
+"import_pages_button" = "Importa %d pàgines";
+"import_images_button" = "Importa %d imatges";
+"select_all" = "Selecciona tot";
+"deselect_all" = "Suprimeix selecció";
+"select_images" = "Selecciona imatges";
+"select_pdf" = "Selecciona PDF";
+"import_title" = "Importa";
+"import_images_title" = "Importa";
+"import_end" = "Final";
+"import_start" = "Inici";
+"select_starting_page" = "Selecciona pàgina d'inici";
+"from_page" = "des de pàgina";
+"import_from_page_title" = "Selecciona posició per importar";
+"copy_from_page_title" = "Selecciona posició per copiar";
+
+// MARK: - SETTINGS NOTES
+"save_settings" = "DESA";
+"global_settings" = "Ajustos globals";
+"notebook_settings" = "AJUSTOS DE LA LLIBRETA";
+"restore_default" = "RESTAURA";
+"save_template_settings" = "DESA NOVA PLANTILLA";
+"orientation" = "Orientació";
+"portrait" = "vertical";
+"landscape" = "horizontal";
+"pass_pages" = "Scroll";
+"full_page" = "Pàg. sencera";
+"roll" = "Roll";
+"background_color" = "Color de fons";
+"lines" = "Línies";
+"color" = "Color";
+"intensity" = "Intensitat";
+"width" = "Gruix";
+"reading_line" = "Línia de lectura";
+"grid" = "Quadrícula";
+"page_numbers" = "Numeració de la pàgina";
+"counter" = "Contador";
+"foward" = "successiu";
+"backward" = "regressiu";
+"eraser" = "Goma d'esborrar";
+"pixel" = "pixel";
+"stroke" = "traç";
+"preview" = "vista prèvia";
+"change_color" = "Canviar color";
+"settings_name_placeholder" = "Nom de l'ajustament";
+"pages" = "Pàgines";
+"alignment_bottom_trailling" = "BAIX | DRETA";
+"alignment_bottom_leading" = "BAIX | ESQUERRA";
+"alignment_top_trailling" = "DALT | DRETA";
+"alignment_top_leading" = "DALT | ESQUERRA";
+"alignment_none" = "CAP";
+"size" = "Mida";
+"tools_configurator" = "Configuració Eines";
+"select_tool" = "Selecció Eines";
+"magic_button_editor" = "Editor Botons Màgics";
+"archive_delete_on" = "%@ a %@";
+"split_description" = "Premi per afegir split";
+"release_build_version" = "v%@ Release %@";
+
+// MARK: - Banner Messages
+"msg_gps_authorization" = "Necessiteu permisos de GPS per a aquesta funcionalitat. Aneu a la configuració de l'iPad i activeu els permisos de GPS per a Rally Codriver App.";
+"msg_magic_buttons_empty" = "No hi ha botons màgics configurats. Aneu als ajustos de la llibreta i afegiu botons màgics.";
+"msg_gps_localization" = "Localització en progrés...";
+"msg_gps_localization_stopped" = "S'han aturat les actualitzacions de localització";
+"msg_invalid_data_title" = "DADES NO VÀLIDES";
+"msg_invalid_data" = "Algunes passades tenen dades no vàlides. Reviseu tots els camps.";
+"msg_export_pdf_title" = "Exporta PDF \"%@\" a...";
+"msg_create_document_title" = "CREA DOCUMENT";
+"msg_create_document_error" = "No s'ha pogut crear el document. Reviseu tots els camps.";
+"msg_export_document_title" = "EXPORTA DOCUMENT";
+"msg_export_document_success" = "Document PDF creat i desat a la carpeta seleccionada";
+"msg_export_document_orientation_warning_data" = "Només es poden exportar documents en configuració vertical. Modifiqueu l'orientació del mode N i R a vertical i torneu-ho a provar.";
+"msg_import_pages_orientation_warning_data" = "Només podeu importar pàgines en configuració vertical. Modifiqueu l'orientació del mode N i R a vertical i torneu-ho a provar.";
+"msg_import_images_orientation_warning_data" = "Només es poden importar imatges en configuració vertical. Modifica l'orientació del mode N i R a vertical i torna-ho a provar.";
+"msg_import_pages_from_orientation_warning_data" = "Només es poden importar imatges des d'un document amb una disposició vertical. Modifica l'orientació del mode N i R a vertical en el document des del qual vols importar i torna-ho a intentar.";
+"msg_zoom_orientation_warning_data" = "Només es poden reparar documents amb configuració vertical. Canvia l'orientació dels modes N i R a vertical a la configuració de les teves notes i torna-ho a intentar.";
+"msg_zoom_alert_warning_data" = "Aquesta eina modifica la mida de la lletra a totes les pàgines de les notes. Està pensada per ajustar i/o reparar la mida de la lletra que es mostra a la pàgina. Si l'utilitzes, assegura't de no perdre'n cap part de la visió de la informació mostrada. Desitges continuar?";
+"msg_export_document_error_data" = "No s'ha pogut exportar el document. Reviseu tots els camps.";
+"msg_export_document_error_filename" = "No s'ha pogut exportar el document a PDF. Error en crear el nom de l'arxiu.";
+"msg_export_document_error" = "No s'ha pogut exportar el document a PDF";
+"msg_save_document_title" = "DESA DOCUMENT";
+"msg_save_document_success" = "Tots els documents actualitzats i desats";
+"msg_save_document_error_data" = "El document té dades no vàlides. Reviseu tots els camps.";
+"msg_save_document_error_duplicate" = "El document no s'ha pogut desar perquè ja existeix un document amb el mateix nom";
+"msg_save_document_error_fields" = "No s'ha pogut desar el document. Reviseu tots els camps i torneu-ho a provar.";
+"msg_settings_restore_title" = "RESTAURA AJUSTOS";
+"msg_settings_restore_error" = "No s'ha pogut restaurar la configuració als ajustos originals de la llibreta. Prova-ho una altra vegada.";
+"msg_settings_restore_success" = "Configuració restaurada als ajustos originals de la llibreta";
+"msg_settings_save_title" = "AJUSTOS DESATS";
+"msg_settings_save_success" = "Tots els ajustos van ser actualitzats i desats";
+"msg_settings_save_error_fields" = "No s'han pogut desar els ajustos. Reviseu tots els camps.";
+"msg_settings_save_error_settings_name" = "No s'han pogut desar els ajustos. Nom d'ajust no vàlid.";
+"msg_settings_templates_delete_title" = "PLANTILLA ESBORRADA";
+"msg_settings_templates_delete_success" = "Plantilla suprimida correctament";
+"msg_settings_templates_delete_error" = "No es pot suprimir la plantilla seleccionada. Prova-ho una altra vegada.";
+"msg_codriver_profile_title" = "DESA PERFIL DEL COPILOT";
+"msg_codriver_profile_success" = "Totes les dades del copilot actualitzades i desades";
+"msg_codriver_profile_error" = "No s'han pogut desar les dades del copilot. Reviseu el format de la imatge i torneu-ho a provar.";
+"msg_folders_archive_duplicate" = "Ja existeix un arxiu amb el mateix nom";
+"msg_folders_import_title" = "IMPORTA ARXIUS";
+"msg_folders_import_success" = "Arxius importats a la carpeta seleccionada";
+"msg_folders_import_error" = "Alguns arxius no es poden importar a la carpeta seleccionada";
+"msg_folders_new_document_title" = "NOU DOCUMENT";
+"msg_folders_new_document_error" = "No es pot crear un document sense la configuració de la llibreta disponibles";
+"msg_folders_load_document_title" = "CARREGANT DOCUMENT";
+"msg_folders_load_document_error" = "No s'ha pogut carregar el document. Reviseu les carpetes de l'aplicació";
+"msg_folders_copy_title" = "COPIANT";
+"msg_folders_copy_success" = "Arxiu copiat a la carpeta seleccionada";
+"msg_folders_copy_error" = "No es pot copiar l'arxiu. Si us plau torna a intentar-ho";
+"msg_folders_move_title" = "DESPLAÇANT";
+"msg_folders_move_success" = "Arxiu desplaçat a la carpeta seleccionada";
+"msg_folders_move_error" = "No es pot desplaçar l'arxiu. Si us plau torna a intentar-ho.";
+"msg_folders_rename_title" = "CANVIANT DE NOM";
+"msg_folders_rename_success" = "Arxiu canviat al nom seleccionat";
+"msg_folders_rename_error" = "No es pot canviar de nom l'arxiu. Si us plau torna a intentar-ho.";
+"msg_folders_delete_folder_title" = "SUPRIMEIX CARPETA";
+"msg_folders_delete_folder_success" = "S'ha suprimit la carpeta seleccionada";
+"msg_folders_delete_folder_error" = "No es pot suprimir la carpeta seleccionada. Si us plau intenta-ho de nou.";
+"msg_folders_delete_file_title" = "SUPRIMEIX ARXIU";
+"msg_folders_delete_file_success" = "S'ha suprimit l'arxiu seleccionat";
+"msg_folders_delete_file_error" = "No es pot suprimir l'arxiu seleccionat. Si us plau intenta-ho de nou.";
+"msg_page_view_import_success" = "Pàgines importades al seu document";
+"msg_trash_restore_success" = "Arxiu restaurat a la carpeta d'origen";
+"msg_delete_folder_title" = "SUPRIMEIX CARPETA";
+"msg_delete_folder_error" = "No es pot suprimir una carpeta amb documents. Elimina primer els documents que són a la carpeta.";
+
+// MARK: - Alerts Messages
+"msg_continue_save" = "S'ha modificat la informació del document. Vols desar-la?";
+"title_select_start_time" = "Selecciona Hora de sortida";
+"msg_notes_exit" = "Voleu abandonar l'edició del document?";
+"msg_remove_all_active_documents" = "Vols suprimir tots els arxius de Documents Actius?";
+"msg_empty_trash" = "Suprimiràs tots els elements de la Paperera, aquesta acció no es pot desfer. Estàs segur que vols eliminar permanentment els elements de la Paperera?";
+
+// MARk: - Languages
+"language_spanish" = "Espanyol";
+"language_english" = "Anglès";
+"language_french" = "Francès";
+
+// MARK: - Documents Folder name
+"rally_folder_roadbooks" = "Roadbooks";
+"rally_folder_pacenotes" = "Llibreta de notes";
+"rally_folder_notice" = "Tauler d’anuncis";
+"personal_docs_folder_codriver" = "Copilot";
+"personal_docs_folder_driver" = "Pilot";
+"personal_docs_folder_car" = "Cotxe";
+"personal_docs_folder_calendar" = "Calendari";
+"personal_docs_folder_regulations" = "Reglaments";
+
+// MARK: - Subscription banner
+"subscription_title" = "Activa la teva subscripció";
+"msg_purchase_subscription_error_data" = "S'ha produït un error durant el procés de compra. Comproveu la vostra connexió a Internet i torneu-ho a provar.";
+"subscription_feature_title" = "Què pots fer amb la teva subscripció no activa/activa";
+"subscription_feature_1" = "Ús complet de les funcionalitats dels arxius";
+"subscription_feature_2" = "Vista esquema amb importació d'imatges i documents de notes";
+"subscription_feature_3" = "Edició i funcionalitat completa dels documents de notes ja existents";
+"subscription_feature_4" = "Ús complet de les funcionalitats dels documents";
+"subscription_feature_5" = "Sincronització de fitxers amb iCloud";
+
+// MARK: - Cloud Messages
+"cloud_not_available" = "No tens iCloud activat. Per poder utilitzar l'app i tenir una còpia dels teus fitxers al núvol, has d'activar-ho abans. Un cop activat, hauràs de reiniciar l'app.";
+
+// MARK: - Tutorial
+"tutorial_title" = "Primers passos";
+"tutorial_detail" = "Com crear un document de notes?";
+"tutorial_action_button" = "Veure tutorial";
+"tutorial_cancel_action_button" = "Anul.la";
+"tutorial_youtube_action_button" = "Veure tots els tutorials";
+
+// MARK: - Control Version
+"control_version_alert_title" = "Nova versió";
+"control_version_alert_message" = "Hi ha una nova versió del Rallycodriver disponible a l'App Store. Actualitza ara!";
+"control_version_alert_not_now_button" = "Ara no";
+"control_version_alert_update_button" = "Actualitzar";

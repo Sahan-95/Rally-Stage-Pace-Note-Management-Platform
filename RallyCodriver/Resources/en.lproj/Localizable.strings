@@ -1,0 +1,415 @@
+// Copyright ©2023 Rally Solutions. All rights reserved.
+
+// MARK: - ERRORS
+"error_unknow" = "We can't perform this action now, please try again";
+
+// MARK: - VALIDATION
+"field_password_lowercase_letter" = "At least 1 lowercase letter";
+"field_password_uppercase_letter" = "At least 1 uppercase letter";
+"field_password_numbers" = "At least 1 number";
+"field_password_length" = "At least 8 characters";
+"field_email_format" = "Email invalid format";
+
+// MARK: - COMMONS
+"title_folder" = "FOLDER";
+"title_time_card" = "TIME CARD";
+"title_new_document" = "New Document";
+"title_active_documents" = "ACTIVE DOCUMENTS";
+"delete_active_documents" = "Remove All";
+"delete" = "Delete";
+"move_to_trash" = "Send to trash";
+"remove" = "Remove";
+"share" = "Share";
+"alert_title" = "Warning!";
+"continue" = "Continue";
+"move" = "Move";
+"select" = "Select";
+"change" = "Change";
+"close" = "Close";
+"done" = "Done";
+"start" = "Start";
+"stop" = "Stop";
+"confirm" = "Confirm";
+"overwrite" = "Overwrite";
+"automatic" = "A";
+"manual" = "M";
+"reset" = "Reset";
+"edit" = "Edit";
+"time" = "Time";
+"total" = "Total";
+"export" = "Export";
+"on" = "on";
+"off" = "off";
+"save" = "Save";
+"cancel" = "Cancel";
+"create" = "Create";
+"document" = "Document";
+"hours_short" = "H";
+"minutes_short" = "M";
+"seconds_short" = "S";
+"decimals_short" = "D";
+"rename" = "Rename";
+"copy_to" = "Copy...";
+"move_to" = "Move...";
+"shakedown" = "Shakedown";
+"qualifying" = "Qualifying";
+"import_to" = "Import File";
+"modeN" = "N";
+"modeR" = "R";
+"default" = "Default";
+"pen" = "Pen";
+"marker" = "Marker";
+"corrector" = "Corrector";
+"eraser" = "Eraser";
+"icons" = "Icons"; 
+"lasso" = "Lasso";
+"lineWidth" = "Line width";
+"split" = "Split";
+"lights" = "LIGHTS";
+"pdf" = "PDF";
+"km" = "km";
+"mile" = "mi";
+"distance_units" = "Distance units";
+"deleted" = "deleted";
+"exit" = "Yes, I want to exit";
+"back" = "Don't save";
+"add" = "Add";
+"active" = "Yes, I want to continue";
+"ok" = "OK";
+"sos" = "SOS";
+
+// MARK: - HOME
+"tabbar_home" = "HOME";
+"tabbar_documents" = "DOCUMENTS";
+"tabbar_templates" = "TEMPLATES";
+"tabbar_regulations" = "REGULATIONS";
+"tabbar_calendar" = "CALENDAR";
+"tabbar_settings" = "SETTINGS";
+
+// MARK: - Folders
+"documents_files" = "Files";
+"documents_folder" = "Folder";
+"documents_search_file" = "Search file";
+"documents_rename_file" = "Rename";
+"documents_create_file" = "Select notebook settings";
+"documents_modal_delete_file_title" = "Delete file %@?";
+"documents_modal_delete_folder_title" = "Delete folder %@?";
+"documents_modal_overwrite_file_title" = "Overwrite file %@?";
+"documents_modal_folder_year_title" = "Create folder Year";
+"documents_modal_folder_create_title" = "New folder name";
+"documents_modal_folder_create_field" = "Folder name";
+"folder_year" = "YEAR";
+"folder_championship" = "CHAMPIONSHIP";
+"folder_rally" = "RALLY";
+"personal_Documents" = "Personal Docs";
+"search_field_title" = "Search";
+"search_result_title" = "SEARCH RESULT FOR";
+"documents_modal_archive_rename_title" = "New name";
+"documents_modal_archive_rename_field" = "Name";
+"select_rally_on_action" = "Select Rally On Action";
+"folders_popup_copy_folder_title" = "Copy folder \"%@\" to...";
+"folders_popup_copy_file_title" = "Copy file \"%@\" to...";
+"folders_popup_move_folder_title" = "Move folder \"%@\" to...";
+"folders_popup_move_file_title" = "Move file \"%@\" to...";
+"folders_popup_import_title" = "Import files to...";
+"document_active_add" = "Add to Active Documents";
+"document_active_remove" = "Remove from Active Documents";
+"document_active_title" = "Active Documents";
+"document_active_error" = "Can´t do this action with Active Documents";
+
+// MARK: - GLOBAL SETTINGS
+"new_settings" = "New template";
+"settings_template" = "Settings template";
+"settings_app" = "Rally Codriver App";
+"settings_codriver_profile" = "Codriver Profile";
+"settings_notebooks" = "Notebook settings";
+"settings_trash" = "Trash";
+"settings_trash_title" = "deleted files";
+"settings_trash_button" = "empty trash";
+"settings_trash_not_files" = "there are no files in the trash";
+"settings_trash_empty_trash_after" = "Trash files will be removed %@ days after being deleted";
+
+// MARK: - CODRIVER PROFILE
+"field_codriver_name" = "Codriver name";
+"name" = "Name";
+"field_codriver_last_name" = "Codriver last name";
+"last_name" = "Last name";
+"field_codriver_nickname" = "Codriver nickname";
+"birth_date" = "Birth date";
+"language" = "Language";
+"codriver_logo" = "Codriver logo";
+"change_logo" = "Change logo";
+"remove_logo" = "Remove logo";
+"action_save_profile" = "Save profile";
+
+// MARK: - CODRIVER APP
+"website" = "www.rallycodriver.app";
+"user_manual" = "User manual";
+"privacy_politics" = "Privacy policy";
+"legal_text" = "Legal text";
+"contact_email" = "Contact us: ";
+"send_email" = "Send email";
+
+// MARK: - RALLY
+"title_rally_on_action" = "SELECT RALLY ON ACTION";
+
+// MARK: - COVER
+"cover_title" = "Cover";
+"title_cover_create_document" = "CREATE DOCUMENT";
+"title_cover_select_type" = "SELECT TYPE";
+"field_cover_year" = "year";
+"field_cover_championship" = "championship";
+"field_cover_rally" = "rally";
+"field_cover_file_name" = "file name";
+"field_cover_stage_name" = "stage name";
+"field_cover_document_name" = "document name";
+"field_cover_driver" = "driver";
+"field_cover_car" = "car name";
+"action_start_notes" = "START";
+"action_restart_notes" = "CONTINUE FROM (P %d)";
+"action_export_pdf" = "Export PDF";
+"action_duplicate_document" = "Duplicate";
+"action_save_document" = "Save";
+"action_add_stage" = "ADD RUN";
+"field_error_invalid_format" = "Invalid format";
+"stage_special_stage" = "Special Stage";
+"stage_shakedown_qualifying" = "Shakedown Qualifying";
+"stage_test" = "Test";
+"stage_notebook" = "Trial";
+"action_available_splits" = "Available Times/Splits";
+"action_available_splits_compare" = "AVAILABLE TIMES/SPLITS TO COMPARE";
+"action_empty_splits_compare" = "EMPTY TIMES/SPLITS TO COMPARE";
+"select_split" = "SELECT TIME/SPLITS";
+"split_number" = "Split %@";
+"finish_time" = "FINISH TIME";
+"run_date" = "Run Date";
+"run_title" = "RUN";
+"start_title" = "START TIME";
+"splits" = "Times/Splits";
+"import_splits" = "Import Times/Splits";
+"selected_split_title" = "Time/Splits to compare";
+"unselect" = "Unselect";
+"compare_splits_documents_title" = "Compare Times/Splits from other document";
+"edit_finish_time" = "Edit Finish Time";
+"not_compare_time" = "Not Compare Time/Splits";
+
+// MARK: - STAGE INFO
+"stage_info_title" = "Stage Info";
+"description" = "description";
+"ratings" = "ratings";
+"audio_files" = "audio files";
+"tyres" = "tyres";
+"first" = "first";
+"second" = "second";
+"stage_description_placeholder" = "Type your stage description...";
+"stage_info_rating_grip" = "grip level";
+"stage_info_rating_gravel" = "gravel cleaning";
+"stage_info_rating_bumpiness" = "road bumpiness";
+"stage_info_rating_width" = "track width";
+"stage_info_rating_speed" = "average speed";
+"stage_info_rating_cuts" = "cuts";
+"stage_info_rating_puncture" = "tire puncture risk";
+"stage_info_rating_dirtiness" = "road dirtiness";
+"tyres_av" = "FRONT";
+"tyres_ar" = "REAR";
+"tyres_spare" = "SPARE";
+"tyres_election" = "Tyre Choice";
+"tyres_pressures_temperature" = "Pressures and Temperature";
+"tyres_pressures_temperature_placeholder" = "Type your information";
+
+// MARK: - NOTES
+"title_note_mode" = "MODE";
+"clean_page" = "Clean page";
+"add_page_before" = "Add page before";
+"add_page" = "ADD PAGE";
+"add_page_after" = "Add page after";
+"insert_picture" = "Insert picture";
+"import_pages" = "Import pages from";
+"delete_only_page_warning" = "Document needs at least one page.";
+"split" = "Split";
+"delete_pages" = "Remove page";
+"delete_pages_action_title" = "Remove page";
+"confirm_delete_page" = "Remove selected pages";
+"ss_start_time" = "START TIME";
+"total_trip" = "Total Trip";
+"partial_trip" = "Partial Trip";
+"to_finish" = "To Finish";
+"gps_off" = "GPS OFF";
+"gps_not_authorizated" = "GPS NOT AUTHORIZED";
+"magic_buttons_configuration" = "MAGIC BUTTONS CONFIGURATION";
+"gps_activate" = "GPS ACTIVATED";
+"gps_disabled" = "GPS DISABLED";
+"not_available" = "NOT AVAILABLE";
+"grid_selection" = "Grid Selection";
+"import_pages_button" = "Import %d pages";
+"import_images_button" = "Import %d images";
+"select_all" = "Select all";
+"deselect_all" = "Unselect all";
+"select_images" = "Select images";
+"select_pdf" = "Select PDF";
+"import_title" = "Import";
+"import_images_title" = "Import";
+"import_end" = "End";
+"import_start" = "Start";
+"select_starting_page" = "Select starting page";
+"from_page" = "from page";
+"import_from_page_title" = "Select Import Position";
+"copy_from_page_title" = "Select Copy Position";
+
+// MARK: - SETTINGS NOTES
+"save_settings" = "SAVE";
+"global_settings" = "Global Settings";
+"notebook_settings" = "NOTEBOOK SETTINGS";
+"restore_default" = "RESTORE";
+"save_template_settings" = "SAVE NEW TEMPLATE";
+"orientation" = "Orientation";
+"portrait" = "portrait";
+"landscape" = "landscape";
+"pass_pages" = "Scroll";
+"full_page" = "Full page";
+"roll" = "Roll";
+"background_color" = "Background";
+"lines" = "Lines";
+"color" = "Color";
+"intensity" = "Intensity";
+"width" = "Width";
+"reading_line" = "Reading Line";
+"grid" = "Grid";
+"page_numbers" = "Page numbers";
+"counter" = "Counter";
+"foward" = "foward";
+"backward" = "backward";
+"eraser" = "Eraser";
+"pixel" = "pixel";
+"stroke" = "stroke";
+"preview" = "preview";
+"change_color" = "Change color";
+"settings_name_placeholder" = "Settings name";
+"pages" = "Pages";
+"alignment_bottom_trailling" = "BOTTOM | RIGHT";
+"alignment_bottom_leading" = "BOTTOM | LEFT";
+"alignment_top_trailling" = "TOP | RIGHT";
+"alignment_top_leading" = "TOP | LEFT";
+"alignment_none" = "NONE";
+"size" = "Size";
+"tools_configurator" = "Tool Configurations";
+"select_tool" = "Select Tool";
+"magic_button_editor" = "Magic Button Editor";
+"archive_delete_on" = "%@ on %@";
+"split_description" = "Tap to add split";
+"release_build_version" = "v%@ Release %@";
+
+// MARK: - Banner Messages
+"msg_gps_authorization" = "Need GPS permissions for this functionallity. Go to iPad settings and activate GPS permissions for Rally Codriver App.";
+"msg_magic_buttons_empty" = "No Magic Buttons configurated. Go to notebook settings and add Magic Buttons.";
+"msg_gps_localization" = "Localization in progress...";
+"msg_gps_localization_stopped" = "Localization updates stopped";
+"msg_invalid_data_title" = "INVALID DATA";
+"msg_invalid_data" = "Some Run have invalid data. Please review all fields.";
+"msg_export_pdf_title" = "Export PDF \"%@\" to...";
+"msg_create_document_title" = "CREATE DOCUMENT";
+"msg_create_document_error" = "The document could not be created. Please review all fields.";
+"msg_export_document_title" = "EXPORT DOCUMENT";
+"msg_export_document_success" = "Document PDF created and saved in selected folder";
+"msg_export_document_orientation_warning_data" = "You can only export documents in vertical orientation. Change the orientation of mode N and R to vertical and try it again.";
+"msg_import_pages_orientation_warning_data" = "You can only import pages in vertical orientation. Change the orientation of mode N and R to vertical and try it again.";
+"msg_import_images_orientation_warning_data" = "You can only import images in vertical configuration. Change the orientation of mode N and R to vertical and try it again.";
+"msg_import_pages_from_orientation_warning_data" = "Only images can be imported from a document with a vertical layout. Change the orientation of mode N and R to vertical in the document you want to import from and try it again.";
+"msg_zoom_orientation_warning_data" = "Only documents with vertical configuration can be repaired. Change the orientation of modes N and R to vertical in your pacenotes settings and try it again.";
+"msg_zoom_alert_warning_data" = "This tool modifies the font size on all pages of your pacenotes. It’s intended to adjust and/or repair the displayed font size on the page. If you use it, make sure to not lose part of the view of the displayed information. Do you want to proceed?";
+"msg_export_document_error_data" = "The document could not be exported. Please review all fields.";
+"msg_export_document_error_filename" = "Failed trying to export document to PDF. Error creating filename.";
+"msg_export_document_error" = "Failed trying export document to PDF";
+"msg_save_document_title" = "SAVE DOCUMENT";
+"msg_save_document_success" = "All document data updated and saved";
+"msg_save_document_error_data" = "The document has invalid data. Please review all fields.";
+"msg_save_document_error_duplicate" = "The document could not be saved because a document with the same name already exists";
+"msg_save_document_error_fields" = "The document could not be saved. Please review all fields, and try again.";
+"msg_settings_restore_title" = "RESTORE SETTINGS";
+"msg_settings_restore_error" = "Can not restore settings to Original Notebook Settings. Try again.";
+"msg_settings_restore_success" = "Settings restored to Original Notebook Settings";
+"msg_settings_save_title" = "SAVE SETTING";
+"msg_settings_save_success" = "All settings data was updated and saved";
+"msg_settings_save_error_fields" = "The settings could not be saved. Please review all fields.";
+"msg_settings_save_error_settings_name" = "The settings could not be saved. Invalid settings name.";
+"msg_settings_templates_delete_title" = "TEMPLATE DELETED";
+"msg_settings_templates_delete_success" = "Template deleted succesfully";
+"msg_settings_templates_delete_error" = "Can not delete selected template. Try again.";
+"msg_codriver_profile_title" = "SAVE CODRIVER PROFILE";
+"msg_codriver_profile_success" = "All codriver data updated and saved";
+"msg_codriver_profile_error" = "The codriver data could not be saved. Please review image format and try again.";
+"msg_folders_archive_duplicate" = "File with the same name already exists";
+"msg_folders_import_title" = "IMPORT FILES";
+"msg_folders_import_success" = "Files imported to selected folder";
+"msg_folders_import_error" = "Can not import some Files to selected folder";
+"msg_folders_new_document_title" = "NEW DOCUMENT";
+"msg_folders_new_document_error" = "Can not create document without available Notebook Settings";
+"msg_folders_load_document_title" = "LOAD DOCUMENT";
+"msg_folders_load_document_error" = "The document could not be loaded. Please review app folders";
+"msg_folders_copy_title" = "COPY ACTION";
+"msg_folders_copy_success" = "File copied to selected folder";
+"msg_folders_copy_error" = "Can't copy file. Please try again.";
+"msg_folders_move_title" = "MOVE ACTION";
+"msg_folders_move_success" = "File moved to selected folder";
+"msg_folders_move_error" = "Can't move File. Please try again.";
+"msg_folders_rename_title" = "RENAME ACTION";
+"msg_folders_rename_success" = "File renamed with selected name";
+"msg_folders_rename_error" = "Can't rename file. Please try again.";
+"msg_folders_delete_folder_title" = "DELETE FOLDER";
+"msg_folders_delete_folder_success" = "Selected folder deleted";
+"msg_folders_delete_folder_error" = "Can not delete selected folder. Try again.";
+"msg_folders_delete_file_title" = "DELETE FILE";
+"msg_folders_delete_file_success" = "Selected file deleted";
+"msg_folders_delete_file_error" = "Can not delete selected file. Try again.";
+"msg_page_view_import_success" = "Pages imported to your document";
+"msg_trash_restore_success" = "File restored to origin folder";
+"msg_delete_folder_title" = "DELETE FOLDER";
+"msg_delete_folder_error" = "You cannot delete a folder with documents. Delete the documents that are in the folder first.";
+
+// MARK: - Alerts Messages
+"msg_continue_save" = "Document information has been modified. Do you want to save it?";
+"title_select_start_time" = "Select Start Time";
+"msg_notes_exit" = "Do you want to leave this document edition?";
+"msg_remove_all_active_documents" = "Do you want to remove all files from Active Documents?";
+"msg_empty_trash" = "You are going to remove all items from Trash, this action cannot be undone. Are you sure you want to permanently delete these items from the Trash?";
+
+// MARk: - Languages
+"language_spanish" = "Spanish";
+"language_english" = "English";
+"language_french" = "French";
+
+// MARK: - Documents Folder name
+"rally_folder_roadbooks" = "Roadbooks";
+"rally_folder_pacenotes" = "Pacenotes";
+"rally_folder_notice" = "Notice Board";
+"personal_docs_folder_codriver" = "Codriver";
+"personal_docs_folder_driver" = "Driver";
+"personal_docs_folder_car" = "Car";
+"personal_docs_folder_calendar" = "Calendar";
+"personal_docs_folder_regulations" = "Regulations";
+
+// MARK: - Subscription banner
+"subscription_title" = "Activate your subscription";
+"msg_purchase_subscription_error_data" = "An error occurred during the purchase process. Please check your internet connection and try again.";
+"subscription_feature_title" = "What can you do with your not active/active subscription";
+"subscription_feature_1" = "Full use of file functionalities";
+"subscription_feature_2" = "Diagram view with import of images and note documents";
+"subscription_feature_3" = "Editing and full functionality of existing pacenotes";
+"subscription_feature_4" = "Full utilization of document functionalities";
+"subscription_feature_5" = "File synchronization with iCloud";
+
+// MARK: - Cloud Messages
+"cloud_not_available" = "You don't have iCloud active. In order to use the app and have a copy of your files in the cloud, you should activate it. Once activated, you will need to restart the app.";
+
+// MARK: - Tutorial
+"tutorial_title" = "First steps";
+"tutorial_detail" = "How to create a pacenotes document?";
+"tutorial_action_button" = "See tutorial";
+"tutorial_cancel_action_button" = "Cancel";
+"tutorial_youtube_action_button" = "See all tutorials";
+
+// MARK: - Control Version
+"control_version_alert_title" = "New version";
+"control_version_alert_message" = "A new version of RallyCodriver is available on AppStore. Update now!";
+"control_version_alert_not_now_button" = "Not now";
+"control_version_alert_update_button" = "Update";

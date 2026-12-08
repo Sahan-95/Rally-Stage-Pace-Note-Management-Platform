@@ -1,0 +1,388 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "278A02A2",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6469563477",
+    "_askToBuyEnabled" : false,
+    "_billingIssuesEnabled" : false,
+    "_developerTeamID" : "FLJ85DFKPK",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 731329193.55740297,
+    "_locale" : "es_ES",
+    "_storefront" : "ESP",
+    "_storeKitErrors" : [
+      {
+        "current" : {
+          "index" : 2,
+          "type" : "generic"
+        },
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : {
+          "index" : 1,
+          "type" : "purchase"
+        },
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : {
+          "index" : 0,
+          "type" : "verification"
+        },
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : {
+          "index" : 2,
+          "type" : "generic"
+        },
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : {
+          "index" : 2,
+          "type" : "generic"
+        },
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : {
+          "index" : 3,
+          "type" : "generic"
+        },
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : {
+          "index" : 3,
+          "type" : "generic"
+        },
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : {
+          "index" : 0,
+          "type" : "refund request"
+        },
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : {
+          "index" : 4,
+          "type" : "generic"
+        },
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21430724",
+      "localizations" : [
+
+      ],
+      "name" : "SUSCRIPCIONES ESTANDAR",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+            {
+              "eligibility" : [
+                "expired",
+                "new",
+                "existing"
+              ],
+              "internalID" : "808BDE7C",
+              "isStackable" : false,
+              "numberOfPeriods" : 1,
+              "paymentMode" : "free",
+              "referenceName" : "EMBAJADOR",
+              "subscriptionPeriod" : "P3M"
+            },
+            {
+              "eligibility" : [
+                "existing"
+              ],
+              "internalID" : "A060DB9A",
+              "isStackable" : false,
+              "numberOfPeriods" : 1,
+              "paymentMode" : "free",
+              "referenceName" : "RC GOLDCARD",
+              "subscriptionPeriod" : "P1Y"
+            },
+            {
+              "eligibility" : [
+                "existing",
+                "new",
+                "expired"
+              ],
+              "internalID" : "EE495472",
+              "isStackable" : true,
+              "numberOfPeriods" : 1,
+              "paymentMode" : "free",
+              "referenceName" : "RCGOLDCARD",
+              "subscriptionPeriod" : "P1Y"
+            }
+          ],
+          "displayPrice" : "199.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6475583834",
+          "introductoryOffer" : {
+            "internalID" : "CB1D3E0F",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1M"
+          },
+          "localizations" : [
+            {
+              "description" : "Gaudeix de l'app completa durant 1 any",
+              "displayName" : "ANUAL",
+              "locale" : "ca"
+            },
+            {
+              "description" : "Profitez de l'app complète pendant 1 an",
+              "displayName" : "ANNUEL",
+              "locale" : "fr"
+            },
+            {
+              "description" : "Enjoy the full app for 1 year",
+              "displayName" : "ANNUAL",
+              "locale" : "en_GB"
+            },
+            {
+              "description" : "Goditi l'app completa per 1 anno",
+              "displayName" : "ANNUALE",
+              "locale" : "it"
+            },
+            {
+              "description" : "Disfruta de la app completa durante 1 año",
+              "displayName" : "ANUAL",
+              "locale" : "es_ES"
+            }
+          ],
+          "productID" : "RC_ANUAL",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "ANUAL",
+          "subscriptionGroupID" : "21430724",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+            {
+              "eligibility" : [
+                "existing",
+                "expired",
+                "new"
+              ],
+              "internalID" : "4B02A24D",
+              "isStackable" : false,
+              "numberOfPeriods" : 1,
+              "paymentMode" : "free",
+              "referenceName" : "DOCE MESES",
+              "subscriptionPeriod" : "P1Y"
+            },
+            {
+              "eligibility" : [
+                "existing",
+                "new",
+                "expired"
+              ],
+              "internalID" : "B47565D6",
+              "isStackable" : false,
+              "numberOfPeriods" : 1,
+              "paymentMode" : "free",
+              "referenceName" : "FAPA2024",
+              "subscriptionPeriod" : "P3M"
+            },
+            {
+              "eligibility" : [
+                "existing",
+                "new",
+                "expired"
+              ],
+              "internalID" : "E7CB8462",
+              "isStackable" : false,
+              "numberOfPeriods" : 1,
+              "paymentMode" : "free",
+              "referenceName" : "TRES MESES",
+              "subscriptionPeriod" : "P3M"
+            },
+            {
+              "eligibility" : [
+                "new"
+              ],
+              "internalID" : "A828E00E",
+              "isStackable" : false,
+              "numberOfPeriods" : 1,
+              "paymentMode" : "free",
+              "referenceName" : "TRES MESES  SOLO NUEVOS",
+              "subscriptionPeriod" : "P3M"
+            }
+          ],
+          "displayPrice" : "24.99",
+          "familyShareable" : false,
+          "groupNumber" : 3,
+          "internalID" : "6475583904",
+          "introductoryOffer" : {
+            "internalID" : "34F77DBE",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1M"
+          },
+          "localizations" : [
+            {
+              "description" : "Gaudeix de l'app completa durant 1 mes",
+              "displayName" : "MENSUAL",
+              "locale" : "ca"
+            },
+            {
+              "description" : "Goditi l'app completa per 1 mese",
+              "displayName" : "MENSILE",
+              "locale" : "it"
+            },
+            {
+              "description" : "Disfruta de la app completa durante 1 mes",
+              "displayName" : "MENSUAL",
+              "locale" : "es_ES"
+            },
+            {
+              "description" : "Profitez de l'app complète pendant 1 mois",
+              "displayName" : "MENSUEL",
+              "locale" : "fr"
+            },
+            {
+              "description" : "Enjoy the full app for 1 month",
+              "displayName" : "MONTHLY",
+              "locale" : "en_GB"
+            }
+          ],
+          "productID" : "RC_MENSUAL",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "MENSUAL",
+          "subscriptionGroupID" : "21430724",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+            {
+              "eligibility" : [
+                "new"
+              ],
+              "internalID" : "28B1CCD8",
+              "isStackable" : false,
+              "numberOfPeriods" : 1,
+              "paymentMode" : "free",
+              "referenceName" : "FAPA 2024",
+              "subscriptionPeriod" : "P3M"
+            },
+            {
+              "eligibility" : [
+                "existing",
+                "expired"
+              ],
+              "internalID" : "65750A61",
+              "isStackable" : false,
+              "numberOfPeriods" : 1,
+              "paymentMode" : "free",
+              "referenceName" : "PRUEBAS",
+              "subscriptionPeriod" : "P3M"
+            }
+          ],
+          "displayPrice" : "59.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6475583817",
+          "introductoryOffer" : {
+            "internalID" : "2E4FFDAC",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1M"
+          },
+          "localizations" : [
+            {
+              "description" : "Gaudeix de l'app completa durant 3 mesos",
+              "displayName" : "TRIMESTRAL",
+              "locale" : "ca"
+            },
+            {
+              "description" : "Goditi l'app completa per 3 mesi",
+              "displayName" : "TRIMESTRALE",
+              "locale" : "it"
+            },
+            {
+              "description" : "Enjoy the full app for 3 months",
+              "displayName" : "QUARTERLY",
+              "locale" : "en_GB"
+            },
+            {
+              "description" : "Disfruta de la app completa durante 3 meses",
+              "displayName" : "TRIMESTRAL",
+              "locale" : "es_ES"
+            },
+            {
+              "description" : "Profitez de l'app complète pendant 3 mois",
+              "displayName" : "TRIMESTRIEL",
+              "locale" : "fr"
+            }
+          ],
+          "productID" : "RC_TRIMESTRAL",
+          "recurringSubscriptionPeriod" : "P3M",
+          "referenceName" : "TRIMESTRAL",
+          "subscriptionGroupID" : "21430724",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "subscriptionOffersKeyPair" : {
+    "id" : "A2D3B962",
+    "privateKey" : "MIGTAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBHkwdwIBAQQgupKnor4ZWMqjylgytRLzK+1/5ewR/czGyqQBgtd19hOgCgYIKoZIzj0DAQehRANCAARArBdd7vSAsW2nFVYSYeFUON8/AK87V3wLOQmQS40ngzk2SRh2HHWQXCKQ6yvWKxpH3HYD67xoXhRUc6nzLjAH"
+  },
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
